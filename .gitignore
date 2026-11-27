@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.npm-cache/
+*.tsbuildinfo
+next-env.d.ts
+.playwright-browsers/
+
+artifacts/
+playwright-report/
+test-results/
